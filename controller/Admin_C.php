@@ -1,6 +1,7 @@
 <?php
 class Admin_C extends Controller
 {
+    
     public function index()
     {
         $info['nm_user'] = explode('@', $this->session->userdata('emailuser'))[0];
