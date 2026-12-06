@@ -1,4 +1,4 @@
-    <!-- Navbar Start -->
+<!-- Navbar Start -->
     <div class="container-fluid mb-0">
         <div class="row border-top px-xl-5">
            
@@ -24,11 +24,13 @@
                                 </div>
                             </div>
                             <div class="nav-item dropdown">
-                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Pages</a>
+                                <a href="" class="nav-link dropdown-toggle" data-toggle="dropdown">Pages</a>
                                 <div class="dropdown-menu rounded-0 m-0">
                                     <a href="cart.html" class="dropdown-item">Shopping Cart</a>
                                     <a href="checkout.html" class="dropdown-item">Checkout</a>
-                                </div>
+                                     <a href="<?= base_url('Bayar_C/daftarpembayaran') ?>" class="dropdown-item">Daftar Pembayaran</a>
+                            <a href="<?= base_url('Bayar_C/pembayaran') ?>" class="dropdown-item">Pembayaran</a>
+                            </div>
                             </div>
                             <a href="contact.html" class="nav-item nav-link">Contact</a>
                         </div>
@@ -39,19 +41,20 @@
     </div>
     <!-- Navbar End -->
 
- <!-- Back to Top -->
-    <a href="#" class="btn btn-primary back-to-top"><i class="fa fa-angle-double-up"></i></a>
+    <!-- Back To Top -->
+    <a href="#" class="btn btn-primary back-to-top">
+        <i class="fa fa-angle-double-up"></i>
+    </a>
 
+<!-- JavaScript Libraries -->
+<script src="<?= base_url('assets/') ?>lib/easing/jquery-3.4.1.min.js"></script>
+<script src="<?= base_url('assets/') ?>lib/easing/bootstrap.bundle.min.js"></script>
+<script src="<?= base_url('assets/') ?>lib/easing/easing.min.js"></script>
+<script src="<?= base_url('assets/') ?>lib/owlcarousel/owl.carousel.min.js"></script>
 
-    <!-- JavaScript Libraries -->
-    <script src="lib/easing/jquery-3.4.1.min.js"></script>
-    <script src="lib/easing/bootstrap.bundle.min.js"></script>
-    <script src="lib/easing/easing.min.js"></script>
-    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+<!-- Contact Javascript File -->
+<script src="<?= base_url('assets/') ?>mail/jqBootstrapValidation.min.js"></script>
+<script src="<?= base_url('assets/') ?>mail/contact.js"></script>
 
-    <!-- Contact Javascript File -->
-    <script src="mail/jqBootstrapValidation.min.js"></script>
-    <script src="mail/contact.js"></script>
-
-    <!-- Template Javascript -->
-    <script src="js/main.js"></script>
+<!-- Template Javascript -->
+<script src="<?= base_url('assets/') ?>js/main.js"></script>
